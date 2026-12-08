@@ -1,17 +1,17 @@
 ============================================================
 NIFTY 100 DAILY REPORTER
-Run ID          : 48062937720
+Run ID          : 48189258069
 Workflow        : Nifty 100 Daily Reporter
-GitHub Event    : workflow_dispatch
-Trigger Source  : cron-job-org
+GitHub Event    : schedule
+Trigger Source  : github-schedule
 Automated Run   : true
 Marker File     : logs/automation_markers/2026-12-08.success
 Branch / Ref    : main
-Run Date (UTC)  : 2026-12-08 12:45:57 UTC
+Run Date (UTC)  : 2026-12-08 23:43:02 UTC
 ============================================================
 SKIP DECISION    : YES
 Reason           : Successful automated run marker already exists for today (logs/automation_markers/2026-12-08.success).
-Requested by     : cron-job-org
+Requested by     : github-schedule
 Action Taken     : Main Python execution skipped.
 Rule Applied     : Only automated runs block later automated runs on the same day.
 ============================================================
