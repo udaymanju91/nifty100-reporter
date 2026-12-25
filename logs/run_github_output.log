@@ -1,17 +1,174 @@
 ============================================================
 NIFTY 100 DAILY REPORTER
-Run ID          : 51649785880
+Run ID          : 51787180537
 Workflow        : Nifty 100 Daily Reporter
-GitHub Event    : schedule
-Trigger Source  : github-schedule
+GitHub Event    : workflow_dispatch
+Trigger Source  : cron-job-org
 Automated Run   : true
-Marker File     : logs/automation_markers/2026-12-24.success
+Marker File     : logs/automation_markers/2026-12-25.success
 Branch / Ref    : main
-Run Date (UTC)  : 2026-12-24 19:07:46 UTC
+Run Date (UTC)  : 2026-12-25 12:46:03 UTC
 ============================================================
-SKIP DECISION    : YES
-Reason           : Successful automated run marker already exists for today (logs/automation_markers/2026-12-24.success).
-Requested by     : github-schedule
-Action Taken     : Main Python execution skipped.
-Rule Applied     : Only automated runs block later automated runs on the same day.
+SKIP DECISION    : NO
+Reason           : No automated success marker found for today.
+Execution Source : cron-job-org
+Rule Applied     : Manual runs are always allowed; only automated runs deduplicate each other.
 ============================================================
+2026-12-25 12:46:04,352 | INFO | Nifty 100 Daily EMA Cross Reporter | Version 3.3.8 | Released 2026-04-17
+2026-12-25 12:46:04,352 | INFO | Base directory: /home/runner/work/nifty100-reporter/nifty100-reporter
+2026-12-25 12:46:04,352 | INFO | Loaded config. Email enabled: True | Recipients: 1
+2026-12-25 12:46:04,522 | WARNING | NSE session bootstrap HTTP 403 (attempt 1/5) — refreshing NSE session cookie …
+2026-12-25 12:46:14,652 | WARNING | NSE session bootstrap HTTP 403 (attempt 2/5) — refreshing NSE session cookie …
+2026-12-25 12:46:24,768 | WARNING | NSE session bootstrap HTTP 403 (attempt 3/5) — refreshing NSE session cookie …
+2026-12-25 12:46:34,937 | WARNING | NSE session bootstrap HTTP 403 (attempt 4/5) — refreshing NSE session cookie …
+2026-12-25 12:46:45,099 | INFO | NSE session bootstrap status: 403
+2026-12-25 12:46:45,100 | INFO | Downloading Nifty 100 universe from https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv
+2026-12-25 12:46:45,596 | INFO | Universe download status: 200
+2026-12-25 12:46:45,601 | INFO | Universe rows loaded: 100
+2026-12-25 12:46:45,652 | INFO | Loaded history rows: 142853
+2026-12-25 12:46:45,654 | INFO | yfinance history update: 100 symbols | 2026-12-23 → 2026-12-26
+2026-12-25 12:46:45,654 | INFO | yfinance batch download: 100 symbols | 2026-12-23 → 2026-12-26
+2026-12-25 12:46:45,656 | INFO | Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-12-25 12:46:52,216 | INFO | yfinance raw shape: (2, 500)
+2026-12-25 12:46:52,413 | INFO | yfinance parsed rows after date-filter: 200
+2026-12-25 12:46:52,415 | INFO | New rows from yfinance: 200
+2026-12-25 12:46:53,196 | INFO | Saved history rows: 142853 | file: /home/runner/work/nifty100-reporter/nifty100-reporter/data/nifty100_ohlcv_history.csv
+2026-12-25 12:46:53,245 | INFO | Loaded history rows: 142853
+2026-12-25 12:46:53,246 | INFO | Latest OHLCV data is from 2026-12-24
+2026-12-25 12:46:53,258 | INFO | Latest Delivery data is from 2026-12-24
+2026-12-25 12:46:53,287 | INFO | Delivery cache has 30 dates — skipping backfill.
+2026-12-25 12:46:53,288 | INFO | Delivery fetch attempt [0/7] — URL: https://archives.nseindia.com/products/content/sec_bhavdata_full_25122026.csv
+2026-12-25 12:46:54,009 | INFO | Delivery fetch SUCCESS — date: 2026-12-25 | size: 402619 bytes | URL: https://archives.nseindia.com/products/content/sec_bhavdata_full_25122026.csv
+/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py:880: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df_raw.rename(columns=rename, inplace=True)
+2026-12-25 12:46:54,316 | INFO | Delivery cache updated: 2814 symbols for 2026-12-25 (rows in cache: 83537)
+2026-12-25 12:46:54,316 | INFO | Delivery data: 2814 symbols | fallback=False
+2026-12-25 12:46:54,933 | INFO | Corporate actions bulk OK: 4 raw rows | 1 Nifty100 symbols with events
+2026-12-25 12:47:32,041 | INFO | Corporate actions: 1/100 symbols have events (window 25-12-2026 to 24-01-2027) | Symbols: IOC
+2026-12-25 12:47:32,042 | INFO | Index membership from cache: NIFTY 50 (50 symbols)
+2026-12-25 12:47:32,042 | INFO | Index membership from cache: Nifty Next 50 (50 symbols)
+2026-12-25 12:47:32,042 | INFO | Index membership ready: 100 symbols mapped
+2026-12-25 12:47:32,510 | INFO | News RSS query for ABB: https://news.google.com/rss/search?q=%22ABB+India+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:32,798 | INFO | News RSS status for ABB: 200
+2026-12-25 12:47:35,623 | INFO | News RSS query for APOLLOHOSP: https://news.google.com/rss/search?q=%22Apollo+Hospitals+Enterprise+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:35,845 | INFO | News RSS status for APOLLOHOSP: 200
+2026-12-25 12:47:36,714 | INFO | News RSS query for AXISBANK: https://news.google.com/rss/search?q=%22Axis+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:37,031 | INFO | News RSS status for AXISBANK: 200
+2026-12-25 12:47:38,715 | INFO | News RSS query for BAJFINANCE: https://news.google.com/rss/search?q=%22Bajaj+Finance+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:38,974 | INFO | News RSS status for BAJFINANCE: 200
+2026-12-25 12:47:39,428 | INFO | News RSS query for BANKBARODA: https://news.google.com/rss/search?q=%22Bank+of+Baroda%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:39,777 | INFO | News RSS status for BANKBARODA: 200
+2026-12-25 12:47:40,235 | INFO | News RSS query for BEL: https://news.google.com/rss/search?q=%22Bharat+Electronics+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:40,474 | INFO | News RSS status for BEL: 200
+2026-12-25 12:47:42,136 | WARNING | Skipping BSE — only 61 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:47:43,906 | INFO | News RSS query for CIPLA: https://news.google.com/rss/search?q=%22Cipla+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:44,114 | INFO | News RSS status for CIPLA: 200
+2026-12-25 12:47:45,443 | INFO | News RSS query for DIVISLAB: https://news.google.com/rss/search?q=%22Divi%27s+Laboratories+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:45,663 | INFO | News RSS status for DIVISLAB: 200
+2026-12-25 12:47:45,666 | INFO | News RSS query for DIVISLAB: https://news.google.com/rss/search?q=%22Divi%27s+Laboratories+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:45,874 | INFO | News RSS status for DIVISLAB: 200
+2026-12-25 12:47:45,918 | INFO | News RSS query for DIVISLAB: https://news.google.com/rss/search?q=%22Divi%27s+Laboratories+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:45,943 | INFO | News RSS status for DIVISLAB: 200
+2026-12-25 12:47:45,945 | INFO | News RSS query for DIVISLAB: https://news.google.com/rss/search?q=%22Divi%27s+Laboratories+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:45,970 | INFO | News RSS status for DIVISLAB: 200
+2026-12-25 12:47:46,419 | INFO | News RSS query for DLF: https://news.google.com/rss/search?q=%22DLF+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:46,632 | INFO | News RSS status for DLF: 200
+2026-12-25 12:47:46,634 | INFO | News RSS query for DLF: https://news.google.com/rss/search?q=%22DLF+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:46,829 | INFO | News RSS status for DLF: 200
+2026-12-25 12:47:48,108 | INFO | News RSS query for EICHERMOT: https://news.google.com/rss/search?q=%22Eicher+Motors+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:48,302 | INFO | News RSS status for EICHERMOT: 200
+2026-12-25 12:47:48,454 | INFO | News RSS query for ENRIN: https://news.google.com/rss/search?q=%22Siemens+Energy+India+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:48,645 | INFO | News RSS status for ENRIN: 200
+2026-12-25 12:47:49,044 | INFO | News RSS query for ETERNAL: https://news.google.com/rss/search?q=%22Eternal+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:49,282 | INFO | News RSS status for ETERNAL: 200
+2026-12-25 12:47:50,589 | INFO | News RSS query for GRASIM: https://news.google.com/rss/search?q=%22Grasim+Industries+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:50,785 | INFO | News RSS status for GRASIM: 200
+2026-12-25 12:47:50,830 | INFO | News RSS query for GRASIM: https://news.google.com/rss/search?q=%22Grasim+Industries+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:50,855 | INFO | News RSS status for GRASIM: 200
+2026-12-25 12:47:51,310 | INFO | News RSS query for HAL: https://news.google.com/rss/search?q=%22Hindustan+Aeronautics+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:51,561 | INFO | News RSS status for HAL: 200
+2026-12-25 12:47:52,497 | INFO | News RSS query for HDFCAMC: https://news.google.com/rss/search?q=%22HDFC+Asset+Management+Company+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:52,668 | INFO | News RSS status for HDFCAMC: 200
+2026-12-25 12:47:53,129 | INFO | News RSS query for HDFCBANK: https://news.google.com/rss/search?q=%22HDFC+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:53,389 | INFO | News RSS status for HDFCBANK: 200
+2026-12-25 12:47:55,637 | INFO | News RSS query for ICICIBANK: https://news.google.com/rss/search?q=%22ICICI+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:55,913 | INFO | News RSS status for ICICIBANK: 200
+2026-12-25 12:47:55,958 | INFO | News RSS query for ICICIBANK: https://news.google.com/rss/search?q=%22ICICI+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:55,989 | INFO | News RSS status for ICICIBANK: 200
+2026-12-25 12:47:55,994 | WARNING | Skipping IDEA — only 61 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:47:57,655 | INFO | News RSS query for IOC: https://news.google.com/rss/search?q=%22Indian+Oil+Corporation+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:47:57,871 | INFO | News RSS status for IOC: 200
+2026-12-25 12:48:00,170 | INFO | News RSS query for KOTAKBANK: https://news.google.com/rss/search?q=%22Kotak+Mahindra+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:00,463 | INFO | News RSS status for KOTAKBANK: 200
+2026-12-25 12:48:00,509 | INFO | News RSS query for KOTAKBANK: https://news.google.com/rss/search?q=%22Kotak+Mahindra+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:00,540 | INFO | News RSS status for KOTAKBANK: 200
+2026-12-25 12:48:01,410 | INFO | News RSS query for LT: https://news.google.com/rss/search?q=%22Larsen+%26+Toubro+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:01,702 | INFO | News RSS status for LT: 200
+2026-12-25 12:48:01,708 | WARNING | Skipping LTM — only 212 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:48:02,214 | INFO | News RSS query for M&M: https://news.google.com/rss/search?q=%22Mahindra+%26+Mahindra+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:02,505 | INFO | News RSS status for M&M: 200
+2026-12-25 12:48:03,487 | INFO | News RSS query for MAXHEALTH: https://news.google.com/rss/search?q=%22Max+Healthcare+Institute+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:03,707 | INFO | News RSS status for MAXHEALTH: 200
+2026-12-25 12:48:07,373 | INFO | News RSS query for PIDILITIND: https://news.google.com/rss/search?q=%22Pidilite+Industries+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:07,551 | INFO | News RSS status for PIDILITIND: 200
+2026-12-25 12:48:07,552 | INFO | News RSS query for PIDILITIND: https://news.google.com/rss/search?q=%22Pidilite+Industries+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:07,769 | INFO | News RSS status for PIDILITIND: 200
+2026-12-25 12:48:08,181 | WARNING | Skipping POLYCAB — only 61 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:48:08,595 | WARNING | Skipping POWERINDIA — only 61 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:48:11,539 | INFO | News RSS query for SIEMENS: https://news.google.com/rss/search?q=%22Siemens+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:11,762 | INFO | News RSS status for SIEMENS: 200
+2026-12-25 12:48:11,764 | INFO | News RSS query for SIEMENS: https://news.google.com/rss/search?q=%22Siemens+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:11,969 | INFO | News RSS status for SIEMENS: 200
+2026-12-25 12:48:12,428 | INFO | News RSS query for SOLARINDS: https://news.google.com/rss/search?q=%22Solar+Industries+India+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:12,617 | INFO | News RSS status for SOLARINDS: 200
+2026-12-25 12:48:13,075 | INFO | News RSS query for SUNPHARMA: https://news.google.com/rss/search?q=%22Sun+Pharmaceutical+Industries+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:13,341 | INFO | News RSS status for SUNPHARMA: 200
+2026-12-25 12:48:13,890 | INFO | News RSS query for TATACONSUM: https://news.google.com/rss/search?q=%22Tata+Consumer+Products+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:14,110 | INFO | News RSS status for TATACONSUM: 200
+2026-12-25 12:48:16,234 | INFO | News RSS query for TITAN: https://news.google.com/rss/search?q=%22Titan+Company+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:16,498 | INFO | News RSS status for TITAN: 200
+2026-12-25 12:48:17,138 | INFO | News RSS query for TORNTPHARM: https://news.google.com/rss/search?q=%22Torrent+Pharmaceuticals+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:17,326 | INFO | News RSS status for TORNTPHARM: 200
+2026-12-25 12:48:19,191 | WARNING | Skipping VAML — only 67 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:48:20,075 | WARNING | Skipping VEDPOWER — only 4 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:48:20,076 | WARNING | Skipping VISL — only 4 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:48:20,076 | WARNING | Skipping VOGL — only 7 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-25 12:48:20,948 | INFO | News RSS query for ZYDUSLIFE: https://news.google.com/rss/search?q=%22Zydus+Lifesciences+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:21,177 | INFO | News RSS status for ZYDUSLIFE: 200
+2026-12-25 12:48:21,180 | INFO | News RSS query for ZYDUSLIFE: https://news.google.com/rss/search?q=%22Zydus+Lifesciences+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-25 12:48:21,383 | INFO | News RSS status for ZYDUSLIFE: 200
+2026-12-25 12:48:21,391 | INFO | Index membership from cache: NIFTY 50 (50 symbols)
+2026-12-25 12:48:21,391 | INFO | Index membership from cache: Nifty Next 50 (50 symbols)
+2026-12-25 12:48:21,391 | INFO | Index membership ready: 100 symbols mapped
+2026-12-25 12:48:21,392 | INFO | Market Health: fetching index OHLCV...
+2026-12-25 12:48:21,394 | INFO | Index OHLCV cache fresh for NIFTY 50 (1529 rows)
+2026-12-25 12:48:22,865 | WARNING | niftyindices failed NIFTY NEXT 50 2026-12-22-2026-12-25: Expecting value: line 1 column 2 (char 1)
+2026-12-25 12:48:23,111 | INFO | Index OHLCV via yfinance (JUNIORBEES.NS) for NIFTY NEXT 50: 1523 rows
+2026-12-25 12:48:23,112 | INFO | Market Health: fetching VIX...
+2026-12-25 12:48:23,113 | INFO | VIX cache fresh (227 rows)
+2026-12-25 12:48:23,113 | INFO | Market Health: updating breadth EMA cache...
+2026-12-25 12:48:24,014 | INFO | Market Health [NIFTY 50]: Score=5.5 | Sideways &#x1F7E0;
+2026-12-25 12:48:24,029 | INFO | Market Health [Nifty Next 50]: Score=-25.0 | Weak Bear &#x1F534;
+2026-12-25 12:48:24,088 | INFO | Signal log: appended 4 new signals. Total rows: 1136
+2026-12-25 12:48:24,088 | INFO | Signal log written/updated: /home/runner/work/nifty100-reporter/nifty100-reporter/data/nifty100_signal_log.csv
+2026-12-25 12:48:24,717 | INFO | Signal tracker: updated 121 Active signal rows.
+2026-12-25 12:48:24,730 | INFO | HTML report written: /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261225.html
+2026-12-25 12:48:24,736 | INFO | Market Health Excel sheet written.
+/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py:6251: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  excel_df.rename(columns={"Conviction Explanation Text": "Conviction Explanation"}, inplace=True)
+/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py:6251: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  excel_df.rename(columns={"Conviction Explanation Text": "Conviction Explanation"}, inplace=True)
+/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py:6251: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  excel_df.rename(columns={"Conviction Explanation Text": "Conviction Explanation"}, inplace=True)
+/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py:6251: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  excel_df.rename(columns={"Conviction Explanation Text": "Conviction Explanation"}, inplace=True)
+2026-12-25 12:48:26,329 | INFO | Excel report written: /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261225.xlsx
+2026-12-25 12:48:26,330 | INFO | GitHub Actions detected — skipping Gmail API send (workflow handles email).
+2026-12-25 12:48:26,330 | INFO | Run completed successfully.
+2026-12-25 12:48:26,330 | INFO | Artifacts: /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261225.html | /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261225.xlsx | log: /home/runner/work/nifty100-reporter/nifty100-reporter/logs/run_20261225_181604.log
+Created automation marker: logs/automation_markers/2026-12-25.success
