@@ -1,0 +1,149 @@
+2026-12-29 12:46:10,582 | INFO | Nifty 100 Daily EMA Cross Reporter | Version 3.3.8 | Released 2026-04-17
+2026-12-29 12:46:10,582 | INFO | Base directory: /home/runner/work/nifty100-reporter/nifty100-reporter
+2026-12-29 12:46:10,582 | INFO | Loaded config. Email enabled: True | Recipients: 1
+2026-12-29 12:46:10,669 | WARNING | NSE session bootstrap HTTP 403 (attempt 1/5) — refreshing NSE session cookie …
+2026-12-29 12:46:20,803 | WARNING | NSE session bootstrap HTTP 403 (attempt 2/5) — refreshing NSE session cookie …
+2026-12-29 12:46:30,945 | WARNING | NSE session bootstrap HTTP 403 (attempt 3/5) — refreshing NSE session cookie …
+2026-12-29 12:46:41,079 | WARNING | NSE session bootstrap HTTP 403 (attempt 4/5) — refreshing NSE session cookie …
+2026-12-29 12:46:51,219 | INFO | NSE session bootstrap status: 403
+2026-12-29 12:46:51,220 | INFO | Downloading Nifty 100 universe from https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv
+2026-12-29 12:46:51,594 | INFO | Universe download status: 200
+2026-12-29 12:46:51,598 | INFO | Universe rows loaded: 100
+2026-12-29 12:46:51,644 | INFO | Loaded history rows: 142953
+2026-12-29 12:46:51,645 | INFO | yfinance history update: 100 symbols | 2026-12-27 → 2026-12-30
+2026-12-29 12:46:51,645 | INFO | yfinance batch download: 100 symbols | 2026-12-27 → 2026-12-30
+2026-12-29 12:46:54,648 | INFO | yfinance raw shape: (2, 500)
+2026-12-29 12:46:54,820 | INFO | yfinance parsed rows after date-filter: 200
+2026-12-29 12:46:54,821 | INFO | New rows from yfinance: 200
+2026-12-29 12:46:55,435 | INFO | Saved history rows: 143053 | file: /home/runner/work/nifty100-reporter/nifty100-reporter/data/nifty100_ohlcv_history.csv
+2026-12-29 12:46:55,478 | INFO | Loaded history rows: 143053
+2026-12-29 12:46:55,479 | INFO | Latest OHLCV data is from 2026-12-29
+2026-12-29 12:46:55,489 | INFO | Latest Delivery data is from 2026-12-28
+2026-12-29 12:46:55,514 | INFO | Delivery cache has 28 dates — skipping backfill.
+2026-12-29 12:46:55,514 | INFO | Delivery fetch attempt [0/7] — URL: https://archives.nseindia.com/products/content/sec_bhavdata_full_29122026.csv
+2026-12-29 12:46:56,057 | INFO | Delivery fetch SUCCESS — date: 2026-12-29 | size: 406397 bytes | URL: https://archives.nseindia.com/products/content/sec_bhavdata_full_29122026.csv
+2026-12-29 12:46:56,312 | INFO | Delivery cache updated: 2833 symbols for 2026-12-29 (rows in cache: 78223)
+2026-12-29 12:46:56,313 | INFO | Delivery data: 2833 symbols | fallback=False
+2026-12-29 12:46:56,749 | INFO | Corporate actions bulk OK: 9 raw rows | 2 Nifty100 symbols with events
+2026-12-29 12:47:30,128 | INFO | Corporate actions: 2/100 symbols have events (window 29-12-2026 to 28-01-2027) | Symbols: IOC, VAML
+2026-12-29 12:47:30,128 | INFO | Index membership from cache: NIFTY 50 (50 symbols)
+2026-12-29 12:47:30,128 | INFO | Index membership from cache: Nifty Next 50 (50 symbols)
+2026-12-29 12:47:30,128 | INFO | Index membership ready: 100 symbols mapped
+2026-12-29 12:47:30,544 | INFO | News RSS query for ABB: https://news.google.com/rss/search?q=%22ABB+India+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:30,744 | INFO | News RSS status for ABB: 200
+2026-12-29 12:47:33,268 | INFO | News RSS query for APOLLOHOSP: https://news.google.com/rss/search?q=%22Apollo+Hospitals+Enterprise+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:33,447 | INFO | News RSS status for APOLLOHOSP: 200
+2026-12-29 12:47:34,211 | INFO | News RSS query for AXISBANK: https://news.google.com/rss/search?q=%22Axis+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:34,499 | INFO | News RSS status for AXISBANK: 200
+2026-12-29 12:47:34,536 | INFO | News RSS query for AXISBANK: https://news.google.com/rss/search?q=%22Axis+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:34,548 | INFO | News RSS status for AXISBANK: 200
+2026-12-29 12:47:36,023 | INFO | News RSS query for BAJFINANCE: https://news.google.com/rss/search?q=%22Bajaj+Finance+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:36,289 | INFO | News RSS status for BAJFINANCE: 200
+2026-12-29 12:47:36,687 | INFO | News RSS query for BANKBARODA: https://news.google.com/rss/search?q=%22Bank+of+Baroda%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:36,976 | INFO | News RSS status for BANKBARODA: 200
+2026-12-29 12:47:37,376 | INFO | News RSS query for BEL: https://news.google.com/rss/search?q=%22Bharat+Electronics+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:37,595 | INFO | News RSS status for BEL: 200
+2026-12-29 12:47:39,102 | WARNING | Skipping BSE — only 63 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:47:40,602 | INFO | News RSS query for CIPLA: https://news.google.com/rss/search?q=%22Cipla+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:40,773 | INFO | News RSS status for CIPLA: 200
+2026-12-29 12:47:41,895 | INFO | News RSS query for DIVISLAB: https://news.google.com/rss/search?q=%22Divi%27s+Laboratories+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:42,071 | INFO | News RSS status for DIVISLAB: 200
+2026-12-29 12:47:42,109 | INFO | News RSS query for DIVISLAB: https://news.google.com/rss/search?q=%22Divi%27s+Laboratories+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:42,120 | INFO | News RSS status for DIVISLAB: 200
+2026-12-29 12:47:42,515 | INFO | News RSS query for DLF: https://news.google.com/rss/search?q=%22DLF+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:42,680 | INFO | News RSS status for DLF: 200
+2026-12-29 12:47:42,682 | INFO | News RSS query for DLF: https://news.google.com/rss/search?q=%22DLF+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:42,836 | INFO | News RSS status for DLF: 200
+2026-12-29 12:47:42,874 | INFO | News RSS query for DLF: https://news.google.com/rss/search?q=%22DLF+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:42,885 | INFO | News RSS status for DLF: 200
+2026-12-29 12:47:42,887 | INFO | News RSS query for DLF: https://news.google.com/rss/search?q=%22DLF+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:42,967 | INFO | News RSS status for DLF: 200
+2026-12-29 12:47:44,111 | INFO | News RSS query for EICHERMOT: https://news.google.com/rss/search?q=%22Eicher+Motors+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:44,302 | INFO | News RSS status for EICHERMOT: 200
+2026-12-29 12:47:44,434 | INFO | News RSS query for ENRIN: https://news.google.com/rss/search?q=%22Siemens+Energy+India+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:44,611 | INFO | News RSS status for ENRIN: 200
+2026-12-29 12:47:44,969 | INFO | News RSS query for ETERNAL: https://news.google.com/rss/search?q=%22Eternal+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:45,166 | INFO | News RSS status for ETERNAL: 200
+2026-12-29 12:47:46,283 | INFO | News RSS query for GRASIM: https://news.google.com/rss/search?q=%22Grasim+Industries+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:46,459 | INFO | News RSS status for GRASIM: 200
+2026-12-29 12:47:46,868 | INFO | News RSS query for HAL: https://news.google.com/rss/search?q=%22Hindustan+Aeronautics+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:47,113 | INFO | News RSS status for HAL: 200
+2026-12-29 12:47:47,920 | INFO | News RSS query for HDFCAMC: https://news.google.com/rss/search?q=%22HDFC+Asset+Management+Company+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:48,114 | INFO | News RSS status for HDFCAMC: 200
+2026-12-29 12:47:48,517 | INFO | News RSS query for HDFCBANK: https://news.google.com/rss/search?q=%22HDFC+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:48,948 | WARNING | News RSS HDFCBANK HTTP 429 (attempt 1/3) — refreshing NSE session cookie …
+2026-12-29 12:47:54,537 | INFO | News RSS status for HDFCBANK: 200
+2026-12-29 12:47:56,515 | INFO | News RSS query for ICICIBANK: https://news.google.com/rss/search?q=%22ICICI+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:47:56,868 | WARNING | News RSS ICICIBANK HTTP 429 (attempt 1/3) — refreshing NSE session cookie …
+2026-12-29 12:48:02,273 | INFO | News RSS status for ICICIBANK: 200
+2026-12-29 12:48:02,278 | WARNING | Skipping IDEA — only 63 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:03,736 | INFO | News RSS query for IOC: https://news.google.com/rss/search?q=%22Indian+Oil+Corporation+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:03,920 | INFO | News RSS status for IOC: 200
+2026-12-29 12:48:05,990 | INFO | News RSS query for KOTAKBANK: https://news.google.com/rss/search?q=%22Kotak+Mahindra+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:06,310 | INFO | News RSS status for KOTAKBANK: 200
+2026-12-29 12:48:06,348 | INFO | News RSS query for KOTAKBANK: https://news.google.com/rss/search?q=%22Kotak+Mahindra+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:06,360 | INFO | News RSS status for KOTAKBANK: 200
+2026-12-29 12:48:06,396 | INFO | News RSS query for KOTAKBANK: https://news.google.com/rss/search?q=%22Kotak+Mahindra+Bank+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:06,410 | INFO | News RSS status for KOTAKBANK: 200
+2026-12-29 12:48:07,163 | INFO | News RSS query for LT: https://news.google.com/rss/search?q=%22Larsen+%26+Toubro+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:07,420 | INFO | News RSS status for LT: 200
+2026-12-29 12:48:07,425 | WARNING | Skipping LTM — only 214 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:07,820 | INFO | News RSS query for M&M: https://news.google.com/rss/search?q=%22Mahindra+%26+Mahindra+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:08,075 | INFO | News RSS status for M&M: 200
+2026-12-29 12:48:08,834 | INFO | News RSS query for MAXHEALTH: https://news.google.com/rss/search?q=%22Max+Healthcare+Institute+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:09,061 | INFO | News RSS status for MAXHEALTH: 200
+2026-12-29 12:48:09,811 | INFO | News RSS query for MOTHERSON: https://news.google.com/rss/search?q=%22Samvardhana+Motherson+International+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:10,016 | INFO | News RSS status for MOTHERSON: 200
+2026-12-29 12:48:10,054 | INFO | News RSS query for MOTHERSON: https://news.google.com/rss/search?q=%22Samvardhana+Motherson+International+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:10,065 | INFO | News RSS status for MOTHERSON: 200
+2026-12-29 12:48:10,101 | INFO | News RSS query for MOTHERSON: https://news.google.com/rss/search?q=%22Samvardhana+Motherson+International+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:10,111 | INFO | News RSS status for MOTHERSON: 200
+2026-12-29 12:48:12,320 | INFO | News RSS query for PIDILITIND: https://news.google.com/rss/search?q=%22Pidilite+Industries+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:12,502 | INFO | News RSS status for PIDILITIND: 200
+2026-12-29 12:48:12,504 | INFO | News RSS query for PIDILITIND: https://news.google.com/rss/search?q=%22Pidilite+Industries+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:12,711 | INFO | News RSS status for PIDILITIND: 200
+2026-12-29 12:48:13,074 | WARNING | Skipping POLYCAB — only 63 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:13,435 | WARNING | Skipping POWERINDIA — only 63 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:16,018 | INFO | News RSS query for SIEMENS: https://news.google.com/rss/search?q=%22Siemens+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:16,217 | INFO | News RSS status for SIEMENS: 200
+2026-12-29 12:48:16,219 | INFO | News RSS query for SIEMENS: https://news.google.com/rss/search?q=%22Siemens+Ltd.%22+stock+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:16,405 | INFO | News RSS status for SIEMENS: 200
+2026-12-29 12:48:16,808 | INFO | News RSS query for SOLARINDS: https://news.google.com/rss/search?q=%22Solar+Industries+India+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:17,022 | INFO | News RSS status for SOLARINDS: 200
+2026-12-29 12:48:17,422 | INFO | News RSS query for SUNPHARMA: https://news.google.com/rss/search?q=%22Sun+Pharmaceutical+Industries+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:17,671 | INFO | News RSS status for SUNPHARMA: 200
+2026-12-29 12:48:18,146 | INFO | News RSS query for TATACONSUM: https://news.google.com/rss/search?q=%22Tata+Consumer+Products+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:18,343 | INFO | News RSS status for TATACONSUM: 200
+2026-12-29 12:48:20,190 | INFO | News RSS query for TITAN: https://news.google.com/rss/search?q=%22Titan+Company+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:20,420 | INFO | News RSS status for TITAN: 200
+2026-12-29 12:48:20,974 | INFO | News RSS query for TORNTPHARM: https://news.google.com/rss/search?q=%22Torrent+Pharmaceuticals+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:21,163 | INFO | News RSS status for TORNTPHARM: 200
+2026-12-29 12:48:21,557 | INFO | News RSS query for TRENT: https://news.google.com/rss/search?q=%22Trent+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:21,738 | INFO | News RSS status for TRENT: 200
+2026-12-29 12:48:22,971 | WARNING | Skipping VAML — only 69 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:23,730 | WARNING | Skipping VEDPOWER — only 4 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:23,730 | WARNING | Skipping VISL — only 4 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:23,730 | WARNING | Skipping VOGL — only 7 bars available (need 220). Extend history_backfill_days in config.json to include this symbol.
+2026-12-29 12:48:24,502 | INFO | News RSS query for ZYDUSLIFE: https://news.google.com/rss/search?q=%22Zydus+Lifesciences+Ltd.%22+NSE+when:10d&hl=en-IN&gl=IN&ceid=IN:en
+2026-12-29 12:48:24,685 | INFO | News RSS status for ZYDUSLIFE: 200
+2026-12-29 12:48:24,694 | INFO | Index membership from cache: NIFTY 50 (50 symbols)
+2026-12-29 12:48:24,694 | INFO | Index membership from cache: Nifty Next 50 (50 symbols)
+2026-12-29 12:48:24,694 | INFO | Index membership ready: 100 symbols mapped
+2026-12-29 12:48:24,694 | INFO | Market Health: fetching index OHLCV...
+2026-12-29 12:48:24,696 | INFO | Index OHLCV cache fresh for NIFTY 50 (1532 rows)
+2026-12-29 12:48:24,697 | INFO | Index OHLCV cache fresh for NIFTY NEXT 50 (1524 rows)
+2026-12-29 12:48:24,697 | INFO | Market Health: fetching VIX...
+2026-12-29 12:48:24,698 | INFO | VIX cache fresh (230 rows)
+2026-12-29 12:48:24,698 | INFO | Market Health: updating breadth EMA cache...
+2026-12-29 12:48:25,834 | INFO | Breadth EMA cache: 142558 total rows (+95)
+2026-12-29 12:48:25,853 | INFO | Market Health [NIFTY 50]: Score=1.5 | Sideways &#x1F7E0;
+2026-12-29 12:48:25,866 | INFO | Market Health [Nifty Next 50]: Score=-25.0 | Weak Bear &#x1F534;
+2026-12-29 12:48:25,927 | INFO | Signal log: appended 8 new signals. Total rows: 1151
+2026-12-29 12:48:25,927 | INFO | Signal log written/updated: /home/runner/work/nifty100-reporter/nifty100-reporter/data/nifty100_signal_log.csv
+2026-12-29 12:48:26,480 | INFO | Signal tracker: updated 136 Active signal rows.
+2026-12-29 12:48:26,493 | INFO | HTML report written: /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261229.html
+2026-12-29 12:48:26,499 | INFO | Market Health Excel sheet written.
+2026-12-29 12:48:27,934 | INFO | Excel report written: /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261229.xlsx
+2026-12-29 12:48:27,934 | INFO | GitHub Actions detected — skipping Gmail API send (workflow handles email).
+2026-12-29 12:48:27,934 | INFO | Run completed successfully.
+2026-12-29 12:48:27,934 | INFO | Artifacts: /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261229.html | /home/runner/work/nifty100-reporter/nifty100-reporter/reports/nifty100_daily_report_20261229.xlsx | log: /home/runner/work/nifty100-reporter/nifty100-reporter/logs/run_20261229_181610.log
