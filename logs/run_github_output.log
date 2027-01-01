@@ -1,17 +1,45 @@
 ============================================================
 NIFTY 100 DAILY REPORTER
-Run ID          : 53030241043
+Run ID          : 53140366015
 Workflow        : Nifty 100 Daily Reporter
-GitHub Event    : schedule
-Trigger Source  : github-schedule
+GitHub Event    : workflow_dispatch
+Trigger Source  : cron-job-org
 Automated Run   : true
-Marker File     : logs/automation_markers/2026-12-31.success
+Marker File     : logs/automation_markers/2027-01-01.success
 Branch / Ref    : main
-Run Date (UTC)  : 2026-12-31 20:05:18 UTC
+Run Date (UTC)  : 2027-01-01 12:46:07 UTC
 ============================================================
-SKIP DECISION    : YES
-Reason           : Successful automated run marker already exists for today (logs/automation_markers/2026-12-31.success).
-Requested by     : github-schedule
-Action Taken     : Main Python execution skipped.
-Rule Applied     : Only automated runs block later automated runs on the same day.
+SKIP DECISION    : NO
+Reason           : No automated success marker found for today.
+Execution Source : cron-job-org
+Rule Applied     : Manual runs are always allowed; only automated runs deduplicate each other.
 ============================================================
+2027-01-01 12:46:08,918 | INFO | Nifty 100 Daily EMA Cross Reporter | Version 3.3.8 | Released 2026-04-17
+2027-01-01 12:46:08,918 | INFO | Base directory: /home/runner/work/nifty100-reporter/nifty100-reporter
+2027-01-01 12:46:08,918 | INFO | Loaded config. Email enabled: True | Recipients: 1
+2027-01-01 12:46:08,961 | WARNING | NSE session bootstrap HTTP 403 (attempt 1/5) — refreshing NSE session cookie …
+2027-01-01 12:46:19,031 | WARNING | NSE session bootstrap HTTP 403 (attempt 2/5) — refreshing NSE session cookie …
+2027-01-01 12:46:29,118 | WARNING | NSE session bootstrap HTTP 403 (attempt 3/5) — refreshing NSE session cookie …
+2027-01-01 12:46:39,178 | WARNING | NSE session bootstrap HTTP 403 (attempt 4/5) — refreshing NSE session cookie …
+2027-01-01 12:46:49,256 | INFO | NSE session bootstrap status: 403
+2027-01-01 12:46:49,257 | INFO | Downloading Nifty 100 universe from https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv
+2027-01-01 12:46:49,294 | WARNING | Nifty100 universe HTTP 403 (attempt 1/5) — refreshing NSE session cookie …
+2027-01-01 12:46:59,352 | WARNING | Nifty100 universe HTTP 403 (attempt 2/5) — refreshing NSE session cookie …
+2027-01-01 12:47:09,431 | WARNING | Nifty100 universe HTTP 403 (attempt 3/5) — refreshing NSE session cookie …
+2027-01-01 12:47:19,496 | WARNING | Nifty100 universe HTTP 403 (attempt 4/5) — refreshing NSE session cookie …
+2027-01-01 12:47:29,567 | INFO | Universe download status: 403
+2027-01-01 12:47:29,567 | ERROR | Run failed: 403 Client Error: Forbidden for url: https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv
+Traceback (most recent call last):
+  File "/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py", line 6707, in <module>
+    main()
+  File "/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py", line 6630, in main
+    universe = fetch_universe(s)
+               ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nifty100-reporter/nifty100-reporter/nifty100_Report_Final_19042026.py", line 583, in fetch_universe
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv
+
+ERROR: 403 Client Error: Forbidden for url: https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv
+Check log file: /home/runner/work/nifty100-reporter/nifty100-reporter/logs/run_20270101_181608.log
